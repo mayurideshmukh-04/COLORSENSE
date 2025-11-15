@@ -1,0 +1,263 @@
+
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.3s ease;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #ffd1dc, #c8e6c9, #d1c4e9);
+  color: #333;
+  text-align: center;
+}
+
+/* PAGES */
+.page {
+  display: none;
+  padding: 2rem;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+}
+
+.page.active {
+  display: block;
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1, h2 {
+  color: #fff;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.4);
+}
+
+.quote {
+  color: #f0f8ff;
+  font-size: 1.1em;
+}
+
+.top-menu {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+}
+
+.menu-btn {
+  background: rgba(255,255,255,0.3);
+  border: none;
+  color: #fff;
+  margin: 0 4px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.menu-btn:hover {
+  background: rgba(255,255,255,0.6);
+}
+
+.welcome-content {
+  margin-top: 25vh;
+}
+
+.spark-btn {
+  position: relative;
+  background: #ff8fab;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1.1em;
+  overflow: hidden;
+}
+
+.spark-btn:hover {
+  box-shadow: 0 0 20px #fff;
+  transform: scale(1.05);
+}
+
+.spark-btn .stars {
+  display: none;
+  position: absolute;
+  right: 10px;
+  top: 5px;
+}
+
+.spark-btn:active .stars {
+  display: inline;
+  filter: drop-shadow(0 0 10px #fffdef);
+}
+
+.quote-card {
+  margin: 2rem auto;
+  max-width: 500px;
+  padding: 1rem;
+  background: rgba(255,255,255,0.25);
+  border-radius: 20px;
+  color: #fff;
+  font-style: italic;
+}
+
+.quote-card img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+/* Analyzer Page */
+.analyze-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 1rem;
+}
+
+.left-side {
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.right-side {
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#previewImg {
+  width: 220px;
+  border-radius: 12px;
+  margin-top: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.palette-quote {
+  font-size: 1.1em;
+  color: #fff;
+  margin-bottom: 10px;
+  text-shadow: 0 0 5px #000;
+}
+
+.color-palette {
+  display: grid;
+  grid-template-columns: repeat(5, 60px);
+  grid-template-rows: repeat(2, 60px);
+  grid-gap: 12px;
+  justify-content: center;
+}
+
+.color-box {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  border: 2px solid #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 3px rgba(0,0,0,0.2);
+}
+.color-box:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 15px #fff, 0 0 25px #ff8fab, 0 0 35px #ffe680;
+}
+
+#toast {
+  visibility: hidden;
+  min-width: 250px;
+  background-color: #fff;
+  color: #333;
+  text-align: center;
+  border-radius: 8px;
+  padding: 10px;
+  position: fixed;
+  z-index: 1;
+  left: 50%;
+  bottom: 40px;
+  transform: translateX(-50%);
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  font-weight: 500;
+}
+
+#toast.show {
+  visibility: visible;
+  animation: fadein 0.5s, fadeout 0.5s 2.5s;
+}
+
+@keyframes fadein {
+  from { bottom: 20px; opacity: 0; }
+  to { bottom: 40px; opacity: 1; }
+}
+
+@keyframes fadeout {
+  from { bottom: 40px; opacity: 1; }
+  to { bottom: 20px; opacity: 0; }
+}
+
+#contact {
+  margin-top: 25vh;
+  color: #fff;
+}
+
+.shine {
+  text-shadow: 0 0 15px gold;
+}
+.contact-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1em;
+  transition: all 0.3s ease;
+  text-shadow: 0 0 5px #000;
+}
+
+.contact-link:hover {
+  color: #ff8fab;
+  text-shadow: 0 0 15px #fff, 0 0 20px #ff8fab;
+  transform: scale(1.05);
+}
+
+.maker {
+  margin-top: 40px;
+  font-size: 0.9em;
+  font-weight: 500;
+  text-align: center;
+  color: #fff;
+  text-shadow:
+    0 0 5px #ff8fab,
+    0 0 10px #ff8fab,
+    0 0 15px #ff8fab,
+    0 0 20px #ff8fab;
+  animation: glowing 2s infinite alternate;
+}
+
+@keyframes glowing {
+  0% {
+    text-shadow:
+      0 0 5px #ff8fab,
+      0 0 10px #ff8fab,
+      0 0 15px #ff8fab,
+      0 0 20px #ff8fab;
+  }
+  50% {
+    text-shadow:
+      0 0 10px #fff,
+      0 0 20px #ff8fab,
+      0 0 25px #ff8fab,
+      0 0 30px #ff8fab;
+  }
+  100% {
+    text-shadow:
+      0 0 5px #ff8fab,
+      0 0 10px #ff8fab,
+      0 0 15px #ff8fab,
+      0 0 20px #ff8fab;
+  }
+}

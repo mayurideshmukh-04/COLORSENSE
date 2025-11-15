@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ColorSense 🌈</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vibrant.js/1.0.0/Vibrant.min.js"></script>
+</head>
+<body>
+  <div id="spark-layer"></div>
+
+  <!-- 🌸 WELCOME / DASHBOARD PAGE -->
+  <section id="welcome-page" class="page active" style="background-image: url('your-welcome-bg.jpg');">
+    <div class="top-menu">
+      <button class="menu-btn" data-target="welcome-page">🏠 Home</button>
+      <button class="menu-btn" onclick="history.back()">🔙 Back</button>
+      <button class="menu-btn" onclick="window.close()">❌ Exit</button>
+    </div>
+
+    <div class="welcome-content">
+      <h1>Welcome to <span class="shine">ColorSense 🌈</span></h1>
+      <p class="quote">“Make yourself <b>naturally beautiful 💖</b> — every skin tone is unique & radiant!”</p>
+      <button data-target="inspire-page" class="spark-btn">
+        ✨ Start Your Color Journey
+        <span class="stars">🌟</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- 💫 INSPIRATION PAGE -->
+  <section id="inspire-page" class="page">
+    <div class="top-menu">
+      <button class="menu-btn" data-target="welcome-page">🏠 Home</button>
+      <button class="menu-btn" onclick="history.back()">🔙 Back</button>
+      <button class="menu-btn" onclick="window.close()">❌ Exit</button>
+    </div>
+
+    <h2>✨ Inspiration ✨</h2>
+    <div class="quote-card">
+      <img src="images/Image2.jpg" alt="Before-After Example" />
+      <p>“All <span>skin tones</span> are <span>beautiful</span> — you just need the <span>sense for color</span> 💫”</p>
+    </div>
+
+    <div class="quote-card">
+      <img src="images/Image1.jpg" alt="Motivational" />
+      <p>“Confidence shines when your <span>colors</span> match your <span>energy</span> 💖”</p>
+    </div>
+
+    <button data-target="analyzer-page" class="spark-btn">
+      🎨 Go to Analyzer
+      <span class="stars">💫</span>
+    </button>
+  </section>
+
+  <!-- 🎨 COLOR ANALYZER PAGE -->
+  <section id="analyzer-page" class="page">
+    <div class="top-menu">
+      <button class="menu-btn" data-target="welcome-page">🏠 Home</button>
+      <button class="menu-btn" data-target="inspire-page">🔙 Back</button>
+      <button class="menu-btn" onclick="window.close()">❌ Exit</button>
+    </div>
+
+    <h2>🎨 Analyze Your Perfect Colors</h2>
+    <p id="toneInfo">Upload or take a selfie to get personalized color suggestions ✨</p>
+
+    <div class="analyze-container">
+      <div class="left-side">
+        <input type="file" id="fileInput" accept="image/*">
+        <div class="camera-controls">
+          <button id="openCamBtn">📸 Open Camera</button>
+          <button id="captureBtn" disabled>📷 Capture</button>
+          <button id="retakeBtn" style="display:none;">🔁 Retake</button>
+          <button id="analyzeBtn" disabled>🔍 Analyze</button>
+        </div>
+
+        <video id="video" autoplay playsinline style="display:none;"></video>
+        <canvas id="captureCanvas" style="display:none;"></canvas>
+        <img id="previewImg" alt="Your photo" style="display:none; margin-top:10px;">
+      </div>
+
+      <div class="right-side">
+        <p class="palette-quote">“Suggested colors for you 🌸”</p>
+        <div id="paletteContainer" class="color-palette"></div>
+      </div>
+    </div>
+
+    <button data-target="contact-page" class="spark-btn">
+      🌸 Continue
+      <span class="stars">🌟</span>
+    </button>
+  </section>
+
+  <!-- 💕 THANK YOU / CONTACT PAGE -->
+  <section id="contact-page" class="page">
+    <div class="top-menu">
+      <button class="menu-btn" data-target="welcome-page">🏠 Home</button>
+      <button class="menu-btn" data-target="analyzer-page">🔙 Back</button>
+      <button class="menu-btn" onclick="window.close()">❌ Exit</button>
+    </div>
+
+    <div id="contact">
+      <h2>Thank You for using <span class="shine">ColorSense 💕</span></h2>
+      <p>Stay colorful and confident! 🌈</p>
+      <!-- Fancy contact info -->
+<div class="user-contact" style="margin-top:20px; display:flex; flex-direction:column; align-items:center; gap:10px;">
+  <a href="mailto:yourname@example.com" class="contact-link">📧 Email: mayurid672@gmail.com</a>
+  <a href="tel:+911234567890" class="contact-link">📱 Phone: 8856834284</a>
+  <a href="https://wa.me/911234567890" target="_blank" class="contact-link">💬 WhatsApp: +91 8856834284</a>
+</div>
+
+<button data-target="welcome-page" class="spark-btn" style="margin-top:30px;">
+  🔁 Back to Home
+  <span class="stars">✨</span>
+</button>
+
+<p class="maker" style="margin-top:40px; color:#fff; text-shadow: 0 0 5px #000; font-size:0.9em;">
+  Made with 💖 by Mayuri Deshmukh 
+</p>
+
+
+
+    </div>
+  </section>
+
+  <div id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
